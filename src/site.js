@@ -16,8 +16,10 @@ const links = list => list.map(([t, h]) => [t, h]);
 module.exports = {
   // The forms are addressed to it.
   email: 'huzaifakhandurrani@yahoo.com',
-  // The folder the site is served from. With a domain of its own, change this to '/'.
+  // Where the site is published. With a domain of its own, change both: origin to the domain, base to '/'.
+  origin: 'https://huzaifadurrani-khan.github.io',
   base: '/studio_colour/',
+  previewAlt: 'Huzaifa Khan: Good websites start with a good question',
   themeColor: '#ffffff',
   headingFont: 'unbounded.woff2',
   services,
