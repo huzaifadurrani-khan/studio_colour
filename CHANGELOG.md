@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1 – 2026-12-29
+
+- Published with GitHub Pages. The 404 page now finds its styles and links there.
+
 ## 1.0 – 2026-12-29
 
 - First version as its own project: 55 pages in the colour-block design, chosen as the third of three options.
